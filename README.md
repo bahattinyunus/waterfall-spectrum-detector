@@ -52,3 +52,7 @@ Sistem tamamen "Zero-Dependency" prensibiyle yazılmıştır. Hiçbir dış küt
 *Elektronik Harp ve Savunma Sistemleri Meraklısı*
 
 **TASNİF DIŞI // TEKNİK ŞARTNAME VE SİSTEM MİMARİSİ DÖKÜMANIDIR**
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
